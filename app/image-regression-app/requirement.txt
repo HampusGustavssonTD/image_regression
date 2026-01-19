@@ -1,0 +1,22 @@
+# python==3.11.5
+langchain
+tiktoken
+unstructured
+unstructured-inference
+azureopenai
+numpy
+faiss-cpu
+python-dotenv
+streamlit
+langchain
+tiktoken
+azureopenai
+numpy
+faiss-cpu
+python-dotenv
+streamlit
+langchain-community
+langchain_openai
+pypdf
+openai
+pyodbc
